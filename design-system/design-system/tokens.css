@@ -1,15 +1,11 @@
 :root {
-    /* Colors */
-    --color-primary: #0056b3;
-    --color-secondary: #343a40;
-    --color-bg: #f8f9fa;
-    --color-accent: #ffc107;
+  --color-primary: #0056b3;
+  --color-secondary: #6c757d;
+  --color-bg: #f8f9fa;
 
-    /* Typography */
-    --font-size-base: 16px;
+  --color-accent: #ffc107;
 
-    /* Spacing */
-    --spacing-sm: 10px;
-    --spacing-md: 18px;
-    --spacing-lg: 26px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
 }
